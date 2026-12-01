@@ -219,7 +219,7 @@ function drawAuth() {
     const out = mk('button', 'link-btn', 'Sign out'); out.type = 'button';
     out.addEventListener('click', () => signOut(auth));
     p.appendChild(out);
-    authBox.append(p, mk('p', 'auth-note small', 'One review per Google account. Posting again updates your earlier review.'));
+    authBox.append(p, mk('p', 'auth-note small', 'Sign in to review'));
   }
 }
 onAuthStateChanged(auth, u => { user = u; drawAuth(); renderAll(); });
